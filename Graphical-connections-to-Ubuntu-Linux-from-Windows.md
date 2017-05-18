@@ -7,9 +7,9 @@ First step: configure the ```Windows``` system
 
 Second step: configure the ```Linux``` system.
 1.	Install the openssh server: ```sudo apt-get install openssh-server```;
-2.	Open the file ```etc/ssh/ssh_config```, uncomment the ```ForwardX11``` line and change the option from ```no``` to ```yes```.
+2.	Open the file ```/etc/ssh/ssh_config```, uncomment the ```ForwardX11``` line and change the option from ```no``` to ```yes```.
 
-After that, use ```Putty``` to connect to the ```Linux``` machine via ```ssh```. In particular:
+After that, start ```Xming``` and use ```Putty``` to connect to the ```Linux``` machine via ```ssh```. In particular:
 1.	```Session -> Host Name -> put the address of the linux system```;
 2.	```Connection -> SSH -> X11 -> X11 forwarding -> Enable X11 forwarding```.
 
