@@ -10,7 +10,7 @@ Copy the source file, say ```kernel.cu```, from the Linux source directory, say 
 
     pscp user@xxx.xxx.xxx.xxx:/home/user/Desktop/kernel.cu c:\Users\user\Desktop
 
-**Copy Windows to Linux**
+**Copy from Windows to Linux**
 
 Copy the source file, say ```Geometry.cdr```, from the Windows source directory, say ```c:\Users\user\Desktop```, to the Linux destination directory, say ```\Users\user\Desktop```.
 
